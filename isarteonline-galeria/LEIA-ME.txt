@@ -1,1 +1,0 @@
-ISARTEONLINE — versão estática HTML\n\nAbra index.html para testar localmente.\nPara publicar na Cloudflare Pages, carregue o conteúdo desta pasta (index.html e assets/) ou publique o ZIP sem a pasta exterior.\nA versão não necessita de PHP nem de base de dados.\n
